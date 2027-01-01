@@ -1,0 +1,7 @@
+name: zstd
+version: 0.0.1
+
+description: |
+  Pure Crystal Zstandard (RFC 8878) and XXH64. No libzstd, no dependencies.
+
+crystal: ">= 1.16.0"
